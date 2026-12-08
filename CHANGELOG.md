@@ -264,7 +264,7 @@ New feature
 - Announcements include a title and plain-text message.
 - Announcements are in-app only and do not trigger email notifications.
 
-## [0.1.12] — 2025-12-05
+## [0.1.12] — 2026-12-05
 
 **Global Unileft Brand Identity & UI/UX Redesign**  
 Improvement
@@ -274,7 +274,7 @@ Improvement
 - Redesigned public pages, directory, company profiles, individual dashboards, Company Workspace, pricing and shared navigation.
 - Improved layouts, information hierarchy, cards, statistics, charts, forms, tables and responsive behaviour.
 
-## [0.1.11] — 2025-12-05
+## [0.1.11] — 2026-12-05
 
 **Notification Center & Admin Review Alerts**  
 New feature
@@ -286,7 +286,7 @@ New feature
 - Added explicit seen status; opening a notification does not automatically clear it.
 - Added automatic counter refresh when navigating between administrative sections.
 
-## [0.1.10] — 2025-12-05
+## [0.1.10] — 2026-12-05
 
 **International Company Country Selection**  
 Improvement
@@ -296,7 +296,7 @@ Improvement
 - Extended country selection to registration country, company location and office-location forms.
 - Converted existing values to the standard display format.
 
-## [0.1.9] — 2025-12-05
+## [0.1.9] — 2026-12-05
 
 **Pricing Accuracy & Subscription Experience Improvements**  
 Improvement
@@ -308,7 +308,7 @@ Improvement
 - Added current-plan indicators and Business upgrade paths.
 - Added a Business Custom enquiry route.
 
-## [0.1.8] — 2025-12-05
+## [0.1.8] — 2026-12-05
 
 **Complete Pricing & Subscription Management System**  
 New feature
@@ -324,7 +324,7 @@ New feature
 
 The release entry recorded the following plan prices at that time: Individual Plus €2.99/month or €26.91/year, Business Standard €19/month and Business Custom by quotation. These are historical figures, not a statement of current pricing.
 
-## [0.1.7] — 2025-12-05
+## [0.1.7] — 2026-12-05
 
 **Open Registration & User Account Management**  
 New feature
@@ -336,7 +336,7 @@ New feature
 - Recorded that account deletion removes personal records while preserving anonymised data used by the Index.
 - Removed the invitation requirement after email verification.
 
-## [0.1.6] — 2025-12-05
+## [0.1.6] — 2026-12-05
 
 **Public Company Submission Form**  
 New feature
@@ -347,14 +347,14 @@ New feature
 - Linked the submitter to the company as its representative.
 - Added duplicate-name prevention, rejection explanations and logo uploads.
 
-## [0.1.5] — 2025-12-05
+## [0.1.5] — 2026-12-05
 
 **Company Demo Status Display Fix**  
 Bug fix
 
 Corrected company profile demonstration labels so that they reflect each company's actual demo status.
 
-## [0.1.4] — 2025-12-05
+## [0.1.4] — 2026-12-05
 
 **Stripe Payments Integration**  
 New feature
@@ -368,7 +368,7 @@ New feature
 
 The source entry records historical price configurations. Refer to current in-product pricing for current commercial terms.
 
-## [0.1.3] — 2025-12-05
+## [0.1.3] — 2026-12-05
 
 **Contributions Management & Moderation System**  
 New feature
@@ -380,7 +380,7 @@ New feature
 - Added moderation before publication or eligibility for the Unileft Index.
 - Added audit logging for moderation and management actions.
 
-## [0.1.2] — 2025-12-05
+## [0.1.2] — 2026-12-05
 
 **Advanced Company Directory & Profile Management**  
 New feature
@@ -393,7 +393,7 @@ New feature
 - Added demonstration-company identification and featured company selection.
 - Improved directory search, filters and company cards.
 
-## [0.1.1] — 2025-12-05
+## [0.1.1] — 2026-12-05
 
 **Advanced Administration & Super Admin**  
 New feature
@@ -405,7 +405,7 @@ New feature
 - Added platform analytics.
 - Enforced permissions server-side.
 
-## [0.1.0] — 2025-12-05
+## [0.1.0] — 2026-12-05
 
 **Initial Unileft Beta Release**  
 New feature
